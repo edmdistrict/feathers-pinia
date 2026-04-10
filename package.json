@@ -104,7 +104,7 @@
     "@vue/compiler-sfc": "^3.4.18",
     "@vue/eslint-config-typescript": "^12.0.0",
     "autoprefixer": "^10.4.17",
-    "axios": "^1.6.7",
+    "axios": "^1.15.0",
     "c8": "^9.1.0",
     "cspell-cli": "^8.3.0",
     "eslint": "^8.56.0",
