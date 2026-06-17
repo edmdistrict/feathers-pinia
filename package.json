@@ -111,7 +111,7 @@
     "eslint-plugin-import": "^2.29.1",
     "eslint-plugin-vue": "^9.21.1",
     "flexsearch": "^0.7.43",
-    "markdown-it": "^14.0.0",
+    "markdown-it": "^14.2.0",
     "path": "^0.12.7",
     "pinia": "^2.1.7",
     "postcss-nested": "^6.0.1",
